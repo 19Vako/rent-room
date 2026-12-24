@@ -24,7 +24,7 @@ export const useSearchRoomsStore = create<SearchRoomsState>((set) => ({
   searchDates: null,
   numberOfPeople: 1,
 
-  priceRange: { min: 0, max: 10000 },
+  priceRange: null,
 
   setRooms: (rooms) => set({ rooms }),
   setIsLoading: (isLoading) => set({ isLoading }),
