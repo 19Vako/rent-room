@@ -21,8 +21,6 @@ export default function PriceFilter() {
   const currentMin = localMin ?? priceRange?.min ?? absoluteMin;
   const currentMax = localMax ?? priceRange?.max ?? absoluteMax;
 
-  // Show the price filter only after room data is available.
-  // Otherwise, it appears empty on initial load.
   if (isLoading || rooms.length === 0) return null;
 
   const handleMinChange = (e: React.ChangeEvent<HTMLInputElement>) => {
